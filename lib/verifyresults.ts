@@ -9,7 +9,7 @@ export async function verifyResults(openaiResult: any, imageUrl: string) {
     const base64Image = Buffer.from(buffer).toString("base64");
 
     const model = genAI.getGenerativeModel({
-      model: "gemini-3-pro-preview",
+      model: "gemini-2.0-flash",
     });
 
     const prompt = `
